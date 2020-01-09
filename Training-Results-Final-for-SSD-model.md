@@ -3,6 +3,7 @@
 ## 1. Quality: 100
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training100
 Results:
+
 | Quality                  | 100      |
 |--------------------------|----------|
 | classification_loss      | 2.352968 |
@@ -16,4 +17,4 @@ Results:
 | Pedestrian               | 0.060617 |
 | Truck                    | 0.412823 |
 | Van                      | 0.292274 |
-| mAP@0.5IOU               | 0.482949 |
+| mAP at 0.5IOU            | 0.482949 |
