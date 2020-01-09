@@ -11,6 +11,10 @@ test_40.record
 train_40.record
 
 3. Creating 40% quality jpg images:
-/home/ubuntu/data/images_40
+```/home/ubuntu/data/images_40```
+
+4. Created new csv files, because original csv files have filenames ending with bmp.
+We need filenames ending with jpg, otherwise tfrecords can not be created.
+These 2 files are located in ```/home/ubuntu/data/data_original/csv```
 
 4. Creating 40% quality tf records
