@@ -17,4 +17,8 @@ train_40.record
 We need filenames ending with jpg, otherwise tfrecords can not be created.
 These 2 files are located in ```/home/ubuntu/data/data_original/csv```
 
-4. Creating 40% quality tf records
+5. Creating 40% quality tf records
+
+6. Starting training on 40% data
+
+7. Also creating 30% jpg files in parallel.
