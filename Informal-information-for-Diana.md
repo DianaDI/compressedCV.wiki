@@ -6,4 +6,11 @@ This new folder basically has bmp images in 100% quality format, even though the
 
 Hence, I suggest to treat this as 100% baseline model.
 
-2. 
+2. Deleting 2 files from record folder:
+test_40.record
+train_40.record
+
+3. Creating 40% quality jpg images:
+/home/ubuntu/data/images_40
+
+4. Creating 40% quality tf records
