@@ -1,5 +1,7 @@
 ### Please refer to the config file in each specified folder for hyperparameter information.
 
+All the data can be found on /home/ubuntu/data
+
 ## 1. Baseline: 100% bmp files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training100
 Results:
