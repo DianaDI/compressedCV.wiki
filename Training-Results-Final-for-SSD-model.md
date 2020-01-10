@@ -39,3 +39,23 @@ Results:
 | Truck                    | 0.413960 |
 | Van                      | 0.286167 |
 | mAP at 0.5IOU            | 0.488371 |
+
+## 3. 30% jpg files
+Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training30
+> (Note: I have stopped the training at 12k steps because it was night and I wanted to start another training so that it could run overnight. I will resume this training later.)
+Results:
+
+| Quality                  | 30       |
+|--------------------------|----------|
+| classification_loss      | 2.372779 |
+| localization_loss        | 1.269795 |
+| Bicycle                  | 0.002784 |
+| Bike_Bicycle_w/out_human | nan      |
+| Bus                      | 0.241317 |
+| Ignored                  | nan      |
+| Motorbike                | 0.000000 |
+| PassengerCar             | 0.537884 |
+| Pedestrian               | 0.066963 |
+| Truck                    | 0.412930 |
+| Van                      | 0.295425 |
+| mAP at 0.5IOU            | 0.482633 |
