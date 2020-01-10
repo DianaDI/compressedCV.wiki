@@ -25,15 +25,15 @@ Results:
 
 | Quality                  | 40       |
 |--------------------------|----------|
-| classification_loss      | x |
-| localization_loss        | x |
-| Bicycle                  | x |
-| Bike_Bicycle_w/out_human | x      |
-| Bus                      | x |
-| Ignored                  | x      |
-| Motorbike                | x |
-| PassengerCar             | x |
-| Pedestrian               | x |
-| Truck                    | x |
-| Van                      | x |
-| mAP at 0.5IOU            | x |
+| classification_loss      | 2.361523 |
+| localization_loss        | 1.245563 |
+| Bicycle                  | 0.003210 |
+| Bike_Bicycle_w/out_human | nan      |
+| Bus                      | 0.229718 |
+| Ignored                  | nan      |
+| Motorbike                | 0.000000 |
+| PassengerCar             | 0.543328 |
+| Pedestrian               | 0.065265 |
+| Truck                    | 0.413960 |
+| Van                      | 0.286167 |
+| mAP at 0.5IOU            | 0.488371 |
