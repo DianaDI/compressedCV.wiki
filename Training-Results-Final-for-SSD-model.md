@@ -97,3 +97,22 @@ Results:
 | Truck                    | 0.397359 |
 | Van                      | 0.267646 |
 | mAP at 0.5IOU            | 0.468544 |
+
+## 4. 5% jpg files
+Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training5
+Results:
+
+| Quality                  | 5        |
+|--------------------------|----------|
+| classification_loss      | 2.697109 |
+| localization_loss        | 1.459186 |
+| Bicycle                  | 0.000737 |
+| Bike_Bicycle_w/out_human | nan      |
+| Bus                      | 0.190448 |
+| Ignored                  | nan      |
+| Motorbike                | 0.000000 |
+| PassengerCar             | 0.496302 |
+| Pedestrian               | 0.042236 |
+| Truck                    | 0.353111 |
+| Van                      | 0.234645 |
+| mAP at 0.5IOU            | 0.441664 |
