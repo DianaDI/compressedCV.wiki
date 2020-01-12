@@ -3,7 +3,7 @@
 All the data can be found on /home/ubuntu/data
 
 ## 1. Baseline: 100% bmp files
-Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training100
+Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training100_bmp
 Results:
 
 | Quality                  | 100      |
@@ -21,7 +21,26 @@ Results:
 | Van                      | 0.292274 |
 | mAP at 0.5IOU            | 0.482949 |
 
-## 2. 40% jpg files
+## 2. Baseline: 100% jpg files
+Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training100
+Results:
+
+| Quality                  | 100      |
+|--------------------------|----------|
+| classification_loss      | PENDING  |
+| localization_loss        | 1.250106 |
+| Bicycle                  | 0.002146 |
+| Bike_Bicycle_w/out_human | nan      |
+| Bus                      | 0.255653 |
+| Ignored                  | nan      |
+| Motorbike                | 0        |
+| PassengerCar             | 0.537846 |
+| Pedestrian               | 0.060617 |
+| Truck                    | 0.412823 |
+| Van                      | 0.292274 |
+| mAP at 0.5IOU            | PENDING  |
+
+## 3. 40% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training40
 Results:
 
@@ -40,7 +59,7 @@ Results:
 | Van                      | 0.286167 |
 | mAP at 0.5IOU            | 0.488371 |
 
-## 3. 30% jpg files
+## 4. 30% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training30
 > (Note: I have stopped the training at 12k steps because it was night and I wanted to start another training so that it could run overnight. I will resume this training later.)
 Results:
@@ -60,7 +79,7 @@ Results:
 | Van                      | 0.295425 |
 | mAP at 0.5IOU            | 0.482633 |
 
-## 4. 20% jpg files
+## 5. 20% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training20
 Results:
 
@@ -79,7 +98,7 @@ Results:
 | Van                      | 0.279404 |
 | mAP at 0.5IOU            | 0.477106 |
 
-## 4. 10% jpg files
+## 6. 10% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training10
 Results:
 
@@ -98,7 +117,7 @@ Results:
 | Van                      | 0.267646 |
 | mAP at 0.5IOU            | 0.468544 |
 
-## 4. 5% jpg files
+## 7. 5% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training5
 Results:
 
@@ -116,3 +135,22 @@ Results:
 | Truck                    | 0.353111 |
 | Van                      | 0.234645 |
 | mAP at 0.5IOU            | 0.441664 |
+
+## 8. 1% jpg files
+Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training1
+Results:
+
+| Quality                  | 1        |
+|--------------------------|----------|
+| classification_loss      | PENDING  |
+| localization_loss        | 1.459186 |
+| Bicycle                  | 0.000737 |
+| Bike_Bicycle_w/out_human | nan      |
+| Bus                      | 0.190448 |
+| Ignored                  | nan      |
+| Motorbike                | 0.000000 |
+| PassengerCar             | 0.496302 |
+| Pedestrian               | 0.042236 |
+| Truck                    | 0.353111 |
+| Van                      | 0.234645 |
+| mAP at 0.5IOU            | PENDING  |
