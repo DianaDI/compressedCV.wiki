@@ -27,7 +27,7 @@ Results:
 
 | Quality                  | 100      |
 |--------------------------|----------|
-| classification_loss      | PENDING  |
+| classification_loss      | TRAINING |
 | localization_loss        | 1.250106 |
 | Bicycle                  | 0.002146 |
 | Bike_Bicycle_w/out_human | nan      |
@@ -142,15 +142,15 @@ Results:
 
 | Quality                  | 1        |
 |--------------------------|----------|
-| classification_loss      | PENDING  |
-| localization_loss        | 1.459186 |
-| Bicycle                  | 0.000737 |
+| classification_loss      | 3.029760 |
+| localization_loss        | 1.678186 |
+| Bicycle                  | 0.000195 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.190448 |
+| Bus                      | 0.181443 |
 | Ignored                  | nan      |
 | Motorbike                | 0.000000 |
-| PassengerCar             | 0.496302 |
-| Pedestrian               | 0.042236 |
-| Truck                    | 0.353111 |
-| Van                      | 0.234645 |
-| mAP at 0.5IOU            | PENDING  |
+| PassengerCar             | 0.449259 |
+| Pedestrian               | 0.037644 |
+| Truck                    | 0.306344 |
+| Van                      | 0.194870 |
+| mAP at 0.5IOU            | 0.398075 |
