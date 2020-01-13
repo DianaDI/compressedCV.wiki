@@ -20,6 +20,7 @@ Results:
 | Truck                    | 0.412823 |
 | Van                      | 0.292274 |
 | mAP at 0.5IOU            | 0.482949 |
+| Test+Train Data Size     | 274 GB   |
 
 ## 2. Baseline: 100% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training100
@@ -39,6 +40,7 @@ Results:
 | Truck                    | 0.412823 |
 | Van                      | 0.292274 |
 | mAP at 0.5IOU            | PENDING  |
+| Test+Train Data Size     | 51 GB    |
 
 ## 3. 40% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training40
@@ -58,10 +60,12 @@ Results:
 | Truck                    | 0.413960 |
 | Van                      | 0.286167 |
 | mAP at 0.5IOU            | 0.488371 |
+| Test+Train Data Size     | 4 GB     |
 
 ## 4. 30% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training30
 > (Note: I have stopped the training at 12k steps because it was night and I wanted to start another training so that it could run overnight. I will resume this training later.)
+
 Results:
 
 | Quality                  | 30       |
@@ -78,6 +82,7 @@ Results:
 | Truck                    | 0.412930 |
 | Van                      | 0.295425 |
 | mAP at 0.5IOU            | 0.482633 |
+| Test+Train Data Size     | 3.5 GB   |
 
 ## 5. 20% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training20
@@ -97,6 +102,7 @@ Results:
 | Truck                    | 0.402706 |
 | Van                      | 0.279404 |
 | mAP at 0.5IOU            | 0.477106 |
+| Test+Train Data Size     | 2.9 GB   |
 
 ## 6. 10% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training10
@@ -116,6 +122,7 @@ Results:
 | Truck                    | 0.397359 |
 | Van                      | 0.267646 |
 | mAP at 0.5IOU            | 0.468544 |
+| Test+Train Data Size     | 2.3 GB   |
 
 ## 7. 5% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training5
@@ -135,6 +142,7 @@ Results:
 | Truck                    | 0.353111 |
 | Van                      | 0.234645 |
 | mAP at 0.5IOU            | 0.441664 |
+| Test+Train Data Size     | 1.9 GB   |
 
 ## 8. 1% jpg files
 Folder: /home/hitansh/compressedCV/TensorFlow/workspace/training_demo/training1
@@ -154,3 +162,4 @@ Results:
 | Truck                    | 0.306344 |
 | Van                      | 0.194870 |
 | mAP at 0.5IOU            | 0.398075 |
+| Test+Train Data Size     | 1.8 GB   |
