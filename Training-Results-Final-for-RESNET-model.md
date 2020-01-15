@@ -11,18 +11,18 @@ Results:
 
 | Quality                  | 100      |
 |--------------------------|----------|
-| classification_loss      | TRAINING |
-| localization_loss        | 1.250106 |
-| Bicycle                  | 0.002146 |
+| classification_loss      | 0.233760 |
+| localization_loss        | 0.290874 |
+| Bicycle                  | 0.000000 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.255653 |
+| Bus                      | 0.000000 |
 | Ignored                  | nan      |
 | Motorbike                | 0        |
-| PassengerCar             | 0.537846 |
-| Pedestrian               | 0.060617 |
-| Truck                    | 0.412823 |
-| Van                      | 0.292274 |
-| mAP at 0.5IOU            | NA |
+| PassengerCar             | 0.746674 |
+| Pedestrian               | 0.299413 |
+| Truck                    | 0.498222 |
+| Van                      | 0.219089 |
+| mAP at 0.5IOU            | 0.675958 |
 | Test+Train Data Size     | 274 GB   |
 
 ## 2. Baseline 100% jpg files
