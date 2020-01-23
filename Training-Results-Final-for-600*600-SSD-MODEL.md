@@ -8,18 +8,18 @@ Results:
 
 | Quality                  | 100      |
 |--------------------------|----------|
-| classification_loss      | wip |
-| localization_loss        | 1.250106 |
-| Bicycle                  | 0.002146 |
+| classification_loss      | 2.279170 |
+| localization_loss        | 0.695812 |
+| Bicycle                  | 0.001878 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.255653 |
+| Bus                      | 0.353591 |
 | Ignored                  | nan      |
 | Motorbike                | 0        |
-| PassengerCar             | 0.537846 |
-| Pedestrian               | 0.060617 |
-| Truck                    | 0.412823 |
-| Van                      | 0.292274 |
-| mAP at 0.5IOU            | 0.482949 |
+| PassengerCar             | 0.707092 |
+| Pedestrian               | 0.154934 |
+| Truck                    | 0.529435 |
+| Van                      | 0.436302 |
+| mAP at 0.5IOU            | 0.643760 |
 | Test+Train Data Size     | 274 GB   |
 
 ## 2. Baseline: 100% jpg files
@@ -48,18 +48,18 @@ Results:
 
 | Quality                  | 40       |
 |--------------------------|----------|
-| classification_loss      | na |
-| localization_loss        | 1.245563 |
-| Bicycle                  | 0.003210 |
+| classification_loss      | 2.368762 |
+| localization_loss        | 0.732524 |
+| Bicycle                  | 0.000364 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.229718 |
+| Bus                      | 0.338437 |
 | Ignored                  | nan      |
 | Motorbike                | 0.000000 |
-| PassengerCar             | 0.543328 |
-| Pedestrian               | 0.065265 |
-| Truck                    | 0.413960 |
-| Van                      | 0.286167 |
-| mAP at 0.5IOU            | 0.488371 |
+| PassengerCar             | 0.697676 |
+| Pedestrian               | 0.138939 |
+| Truck                    | 0.510908 |
+| Van                      | 0.414305 |
+| mAP at 0.5IOU            | 0.632856 |
 | Test+Train Data Size     | 4 GB     |
 
 ## 4. 30% jpg files
