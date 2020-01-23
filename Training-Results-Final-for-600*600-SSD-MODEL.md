@@ -109,18 +109,18 @@ Results:
 
 | Quality                  | 10       |
 |--------------------------|----------|
-| classification_loss      | na |
-| localization_loss        | 1.332975 |
-| Bicycle                  | 0.001299 |
+| classification_loss      | 2.535832 |
+| localization_loss        | 0.820119 |
+| Bicycle                  | 0.000055 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.223775 |
+| Bus                      | 0.304157 |
 | Ignored                  | nan      |
 | Motorbike                | 0.000000 |
-| PassengerCar             | 0.522283 |
-| Pedestrian               | 0.061378 |
-| Truck                    | 0.397359 |
-| Van                      | 0.267646 |
-| mAP at 0.5IOU            | 0.468544 |
+| PassengerCar             | 0.670660 |
+| Pedestrian               | 0.114642 |
+| Truck                    | 0.482273 |
+| Van                      | 0.379911 |
+| mAP at 0.5IOU            | 0.604801 |
 | Test+Train Data Size     | 2.3 GB   |
 
 ## 7. 5% jpg files
@@ -129,18 +129,18 @@ Results:
 
 | Quality                  | 5        |
 |--------------------------|----------|
-| classification_loss      | na |
-| localization_loss        | 1.459186 |
-| Bicycle                  | 0.000737 |
+| classification_loss      | 2.804251 |
+| localization_loss        | 0.960398 |
+| Bicycle                  | 0.000000 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.190448 |
+| Bus                      | 0.272108 |
 | Ignored                  | nan      |
 | Motorbike                | 0.000000 |
-| PassengerCar             | 0.496302 |
-| Pedestrian               | 0.042236 |
-| Truck                    | 0.353111 |
-| Van                      | 0.234645 |
-| mAP at 0.5IOU            | 0.441664 |
+| PassengerCar             | 0.631331 |
+| Pedestrian               | 0.093116 |
+| Truck                    | 0.415279 |
+| Van                      | 0.329863 |
+| mAP at 0.5IOU            | 0.565084 |
 | Test+Train Data Size     | 1.9 GB   |
 
 ## 8. 1% jpg files
@@ -149,16 +149,16 @@ Results:
 
 | Quality                  | 1        |
 |--------------------------|----------|
-| classification_loss      | na |
-| localization_loss        | 1.678186 |
-| Bicycle                  | 0.000195 |
+| classification_loss      | 3.177610 |
+| localization_loss        | 1.186399 |
+| Bicycle                  | 0.000000 |
 | Bike_Bicycle_w/out_human | nan      |
-| Bus                      | 0.181443 |
+| Bus                      | 0.172128 |
 | Ignored                  | nan      |
 | Motorbike                | 0.000000 |
-| PassengerCar             | 0.449259 |
-| Pedestrian               | 0.037644 |
-| Truck                    | 0.306344 |
-| Van                      | 0.194870 |
-| mAP at 0.5IOU            | 0.398075 |
+| PassengerCar             | 0.556932 |
+| Pedestrian               | 0.054088 |
+| Truck                    | 0.351855 |
+| Van                      | 0.247941 |
+| mAP at 0.5IOU            | 0.492406 |
 | Test+Train Data Size     | 1.8 GB   |
