@@ -1,6 +1,8 @@
-* Koziarski, Michał & Cyganek, Boguslaw. (2018). Impact of Low Resolution on Image Recognition with Deep Neural Networks: An Experimental Study. International Journal of Applied Mathematics and Computer Science. 28. 735-744. 10.2478/amcs-2018-0056. 
+* **Koziarski, Michał & Cyganek, Boguslaw. (2018). Impact of Low Resolution on Image Recognition with Deep Neural Networks: An Experimental Study. International Journal of Applied Mathematics and Computer Science. 28. 735-744. 10.2478/amcs-2018-0056.**
 
 https://www.researchgate.net/publication/330339040_Impact_of_Low_Resolution_on_Image_Recognition_with_Deep_Neural_Networks_An_Experimental_Study
+
+> [low resolution]
 
 Observations:
 > AlexNet (Krizhevsky et al., 2012), VGGNet (Simonyanand Zisserman, 2014) and ResNet (He et al., 2016)
@@ -11,9 +13,12 @@ Observations:
 
 > For relatively low levels of low resolution, applyingsuper-resolution as a form of image preprocessingallowed us to achieve classiﬁcation accuracy closeto that observed on the original, undistorted images.
 
-* Dodge, Samuel, and Lina Karam. "Understanding how image quality affects deep neural networks." 2016 eighth international conference on quality of multimedia experience (QoMEX). IEEE, 2016.
+* **Dodge, Samuel, and Lina Karam. "Understanding how image quality affects deep neural networks." 2016 eighth international conference on quality of multimedia experience (QoMEX). IEEE, 2016.**
 
 https://arxiv.org/pdf/1604.04004.pdf
+
+> [five types of quality distortions: blur, noise, contrast, JPEG, and
+JPEG2000 compression]
 
 > Caffe Reference, VGG-CNN-S, VGG-16, GoogleNet
 
@@ -39,9 +44,11 @@ to decrease. This means that we can be reasonably confident
 that deep networks will perform well on compressed data,
 given that the compression level is sufficient.
 
-* Impact of JPEG 2000 compression on deep convolutional neural networks for metastatic cancer detection in histopathological images
+* **Impact of JPEG 2000 compression on deep convolutional neural networks for metastatic cancer detection in histopathological images**
 
 https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-6/issue-02/027501/Impact-of-JPEG-2000-compression-on-deep-convolutional-neural-networks/10.1117/1.JMI.6.2.027501.full?SSO=1
+
+> [JPEG 2000 compression]
 
 ** Scenario 1: Training on high quality and Testing on low quality images
 
@@ -52,9 +59,11 @@ https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-6/
 > In this experiment, we have trained the networks multiple times, each time using training images that are compressed with a specific ratio. After training, the model is evaluated on the test set, which has been compressed with the same ratio as applied on the training set. Table 2 and Fig. 4 show the obtained results. The outcome drastically differs from the previous experiment. As can be observed, the performance of the CNN is in this case not much impacted, meaning that a CNN can be trained to handle larger compression ratios. The difference between the performance of the model under different compression ratios is minimal. In comparison with the performance of the model in the previous experiment (scenario 1), the improvement is significant per compression rate. For example, the F1 score for compressed images with the factor of 164 is equal to 0.934, whereas when the model is trained on high-quality images, its F1 score was only 0.586. This represents about 59% improvement. A possible explanation for such a strong improvement is the adaptation of the network parameters to the distortion and degradation of the image quality, which are also present in its training set.
 
 
-* Study of the Impact of Standard Image Compression Techniques on Performance of Image Classification with a Convolutional Neural Network
+* **Study of the Impact of Standard Image Compression Techniques on Performance of Image Classification with a Convolutional Neural Network**
 
 https://hal.archives-ouvertes.fr/hal-01725126/document
+
+> [JPEG, JPEG200, HEVC]
 
 > In this study, we have measured the impact of image compression on the classification
 performance of Convolutional Neural Networks (CNNs). By using a pre-trained CNN to
