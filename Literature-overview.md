@@ -52,9 +52,44 @@ https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-6/
 > In this experiment, we have trained the networks multiple times, each time using training images that are compressed with a specific ratio. After training, the model is evaluated on the test set, which has been compressed with the same ratio as applied on the training set. Table 2 and Fig. 4 show the obtained results. The outcome drastically differs from the previous experiment. As can be observed, the performance of the CNN is in this case not much impacted, meaning that a CNN can be trained to handle larger compression ratios. The difference between the performance of the model under different compression ratios is minimal. In comparison with the performance of the model in the previous experiment (scenario 1), the improvement is significant per compression rate. For example, the F1 score for compressed images with the factor of 164 is equal to 0.934, whereas when the model is trained on high-quality images, its F1 score was only 0.586. This represents about 59% improvement. A possible explanation for such a strong improvement is the adaptation of the network parameters to the distortion and degradation of the image quality, which are also present in its training set.
 
 
+* Study of the Impact of Standard Image Compression Techniques on Performance of Image Classification with a Convolutional Neural Network
+
+https://hal.archives-ouvertes.fr/hal-01725126/document
+
+> In this study, we have measured the impact of image compression on the classification
+performance of Convolutional Neural Networks (CNNs). By using a pre-trained CNN to
+classify compressed images, we have shown that on average, an image can be compressed
+by a factor 7, 16, 40 for a JPEG, JPEG200 and an HEVC encoder, respectively, while
+still maintaining a correct classification by the CNN. This study also showed that pretrained AlexNet CNN was making use of JPEG artifacts learned during the training phase
+to perform classification.
+To further study the impact of compression on CNN-based classification, a large set of
+encoding parameters was explored: color-space, resolution, Quantization Parameter (QP).
+Main conclusions of this study are that color is essential for classification with AlexNet
+CNN, and that classification is resilient to image downscaling.
+Finally, we have studied the correlation between classification performance of a CNN
+and image quality measured with two objective metrics, namely the Peak Signal to Noise
+Ratio (PSNR) and the Structural SIMilarity (SSIM). We have found that the SSIM metrics was more appropriate to measure the degradation of an image with regards the CNN
+performance.
+
+** Conclusion
+
+> In this work, we have created a database of compressed images and studied the loss of
+classification efficiency by a CNN, due to compression artifacts.
+Experiments show that on average, images can be compressed by a factor 7, 16, and
+40 with the JPEG, the JPEG2000, and the BPG encoder, respectively, with a loss of 1 on
+classification rank. Thus the BPG encoder outperforms classic compression method in this
+task.
+Experiments also show that classification performance of the CNN was correlated with
+the quality of the images, as evaluated by the SSIM metric. Interestingly, each image can
+be associated to an SSIM threshold below which its classification rank drops.
+Finally, this study shows that because its training set consists of image encoded with
+JPEG encoder, the used CNN partially relies on JPEG artifacts to better classify images.
+
+
 
 ## Other compression techniques
 
 * WebP - 30% less storage than jpeg
 
 https://developers.google.com/speed/webp/docs/compression
+
