@@ -38,3 +38,9 @@ PSNR less than 30 for JPEG2000) that the performance begins
 to decrease. This means that we can be reasonably confident
 that deep networks will perform well on compressed data,
 given that the compression level is sufficient.
+
+## Other compression techniques
+
+* WebP - 30% less storage than jpeg
+
+https://developers.google.com/speed/webp/docs/compression
